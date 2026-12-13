@@ -1,0 +1,27 @@
+[plugin]
+enabled = true
+config_version = "1.0.0"
+
+[private]
+# 私聊准入。
+# blacklist（默认）：targets 里的人被拦截，其余全部放行 —— 名单为空就等于谁都不拦。
+# whitelist：只有 targets 里的人能进来，其余全部丢弃。
+enabled = true
+mode = "blacklist"
+targets = []
+
+[group]
+# 群聊准入。语义同私聊，但名单填群号。
+# 想复刻旧 napcat-adapter 的「只服务几个群」，把 mode 改成 "whitelist" 再填群号。
+enabled = true
+mode = "blacklist"
+targets = []
+
+[ad_guard]
+# 广告正则拦截，默认关闭。
+# 命中对象是消息纯文本；纯文本为空时退回原始文本段。
+enabled = false
+mode = "blacklist"
+# 示例（启用前请自行确认命中面）：
+#   "预约领|免费领|点击链接|加群.{0,6}领|代练|刷赞|出售.{0,4}号"
+patterns = []

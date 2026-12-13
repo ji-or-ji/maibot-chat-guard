@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "id": "ji-or-ji.maibot-chat-guard",
+  "version": "1.0.0",
+  "name": "聊天流准入",
+  "description": "按私聊 / 群聊名单决定入站消息放行或丢弃，补上 SnowLuma 适配器缺失的白名单·黑名单能力。默认黑名单且名单为空，等于全开放；可切换白名单只服务指定聊天。命中即中止，消息不处理、不回复、不入库。兼容 MaiBot 1.2.0 及以上，已在 1.4.10 + SnowLuma 适配器实测。",
+  "author": { "name": "ji-or-ji", "url": "https://github.com/ji-or-ji" },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/ji-or-ji/maibot-chat-guard",
+    "homepage": "https://github.com/ji-or-ji/maibot-chat-guard",
+    "documentation": "https://github.com/ji-or-ji/maibot-chat-guard/blob/main/README.md",
+    "issues": "https://github.com/ji-or-ji/maibot-chat-guard/issues"
+  },
+  "host_application": { "min_version": "1.2.0", "max_version": "1.4.99" },
+  "sdk": { "min_version": "2.0.0", "max_version": "2.24.99" },
+  "dependencies": [],
+  "plugin_type": "management",
+  "capabilities": [],
+  "display": {
+    "icon": { "type": "emoji", "value": "🛡️" }
+  },
+  "i18n": { "default_locale": "zh-CN", "supported_locales": ["zh-CN"] }
+}
